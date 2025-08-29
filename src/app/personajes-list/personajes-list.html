@@ -1,0 +1,24 @@
+<div class="main-container">
+    <h1><b>Personajes de Dragon Ball</b></h1>
+    
+    <br>
+    
+    @if(personajes) {
+    <div class="grid">
+        @for (item of personajes; track $index){
+        <div class="container">
+            <div class="card">
+                <img src="{{item.image}}" class="card-img-top" alt="Photo">
+                <h5 class="card-title">{{item.name}}</h5>
+                <p class="card-text">{{item.race}} - {{item.gender}}</p>
+                <p class="card-text"><b>Base Ki:</b><br>{{item.ki}}</p>
+                <p class="card-text"><b>Total Ki: </b><br>{{item.maxKi}}</p>
+                <p class="card-text"><b>Afilliation: </b><br>{{item.affiliation}}</p>
+        
+            </div>
+        </div>
+        }
+    </div>
+    
+    }
+</div>
